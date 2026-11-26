@@ -5,7 +5,7 @@ set -Eeuo pipefail
 
 readonly HOMEBREW_INSTALL_SCRIPT_URL="https://raw.githubusercontent.com/Homebrew/install/master/install.sh"
 readonly SCRIPT_DIR="$(cd "$(dirname -- "${BASH_SOURCE[0]}")" >/dev/null && pwd)"
-readonly ROOT_DIR="$(cd "$SCRIPT_DIR/../.." && pwd)"
+readonly ROOT_DIR="$(cd "$SCRIPT_DIR/../../.." && pwd)"
 readonly VERBOSE="${VERBOSE:-0}"
 
 source "$ROOT_DIR/etc/scripts/utils.sh"
