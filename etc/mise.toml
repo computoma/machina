@@ -1,0 +1,8 @@
+[settings]
+auto_install = false
+disable_hints = ["registry", "outdated_bump"]
+experimental = true
+use_versions_host = false
+
+[tools]
+node = ["24"]
