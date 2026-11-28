@@ -21,6 +21,8 @@ readonly MACMOUSEFIX_FILE="$ROOT_DIR/etc/macos/${MACMOUSEFIX_KEY}.plist"
 readonly MACMOUSEFIX_FILE_SOURCE="$HOME/Library/Application Support/${MACMOUSEFIX_KEY}/config.plist"
 readonly OBS_DIR="$SCRIPT_DIR/etc/obs/"
 readonly OBS_DIR_SOURCE="$HOME/Library/Application Support/obs-studio/basic"
+# readonly RECTANGLEPRO_KEY="com.knollsoft.Hookshot"
+# readonly RECTANGLEPRO_FILE="$SCRIPT_DIR/etc/${RECTANGLEPRO_KEY}.plist"
 
 # By default this script will install the settings.
 # Call it with the `--save` switch to have it export the settings instead.
@@ -42,6 +44,7 @@ install_app_settings () {
 	run cp "$MACMOUSEFIX_FILE" "$MACMOUSEFIX_FILE_SOURCE"
 	run rm -rf "$OBS_DIR_SOURCE"/*
 	run cp -R "$OBS_DIR"* "$OBS_DIR_SOURCE"
+	# run defaults import "$RECTANGLEPRO_KEY" "$RECTANGLEPRO_FILE"
 	return 0
 }
 
@@ -55,6 +58,7 @@ save_app_settings () {
 	run rm -rf "$OBS_DIR"
 	run cp -R "$OBS_DIR_SOURCE" "$OBS_DIR"
 	run find "$OBS_DIR" -name "*.bak" -type f -delete
+	# run defaults export "$RECTANGLEPRO_KEY" "$RECTANGLEPRO_FILE"
 	return 0
 }
 
