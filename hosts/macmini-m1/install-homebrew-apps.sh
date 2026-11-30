@@ -9,7 +9,6 @@ readonly ROOT_DIR="$(cd "$SCRIPT_DIR/../.." && pwd)"
 readonly VERBOSE="${VERBOSE:-0}"
 readonly HOMEBREW_EXTRA_FORMULAE_HOST=(container)
 readonly HOMEBREW_EXTRA_CASKS_HOST=(
-	# ares-emulator
 	betterdisplay chatgpt codex signal spotify rectangle-pro transmission
 )
 export HOMEBREW_NO_ASK=1
@@ -28,6 +27,6 @@ brew install --ignore-dependencies liblinear lua nmap
 brew unlink openssl@4
 
 logi "Installing Homebrew's casks ..."
-brew install --casks \
+brew install --cask \
 	"${HOMEBREW_DEFAULT_CASKS[@]}" \
 	"${HOMEBREW_EXTRA_CASKS_HOST[@]}"

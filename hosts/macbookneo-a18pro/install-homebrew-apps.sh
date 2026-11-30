@@ -28,7 +28,7 @@ brew install --ignore-dependencies liblinear lua nmap
 brew unlink openssl@4
 
 logi "Installing Homebrew's casks ..."
-brew install --casks \
+brew install --cask \
 	"${HOMEBREW_DEFAULT_CASKS[@]}" \
 	"${HOMEBREW_EXTRA_CASKS_LAPTOP[@]}" \
 	"${HOMEBREW_EXTRA_CASKS_HOST[@]}"

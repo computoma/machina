@@ -10,6 +10,7 @@ readonly VERBOSE="${VERBOSE:-0}"
 source "$SCRIPT_DIR/env.sh"
 source "$ROOT_DIR/etc/scripts/utils.sh"
 
+brew install --cask ares-emulator
 /bin/bash "$ROOT_DIR/etc/macos/scripts/install-azahar.sh"
 /bin/bash "$ROOT_DIR/etc/macos/scripts/install-melonds.sh"
 /bin/bash "$ROOT_DIR/etc/macos/scripts/install-skyemu.sh"
