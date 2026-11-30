@@ -43,11 +43,12 @@ if [[ -d $EXTERNAL_VOLUME ]]; then
 	run ln -fhs "$EXTERNAL_VOLUME"/Developer/computoma "$CODE"
 
 	run ln -fhs "$EXTERNAL_VOLUME"/Documents/Captures "$DOCUMENTS"
-	run ln -fhs "$EXTERNAL_VOLUME"/Documents/Codex "$DOCUMENTS"
+	run ln -fhs "$EXTERNAL_VOLUME"/Documents/ChatGPT "$DOCUMENTS"
 	run ln -fhs "$EXTERNAL_VOLUME"/Documents/Misc "$DOCUMENTS"
 	run ln -fhs "$EXTERNAL_VOLUME"/Documents/Remote "$DOCUMENTS"
 
 	run ln -fhs "$EXTERNAL_VOLUME"/Downloads/Brave "$DOWNLOADS"
+	run ln -fhs "$EXTERNAL_VOLUME"/Downloads/ChatGPT "$DOWNLOADS"
 	run ln -fhs "$EXTERNAL_VOLUME"/Downloads/Misc "$DOWNLOADS"
 	run ln -fhs "$EXTERNAL_VOLUME"/Downloads/Safari "$DOWNLOADS"
 	run ln -fhs "$EXTERNAL_VOLUME"/Downloads/Torrents "$DOWNLOADS"
