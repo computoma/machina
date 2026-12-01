@@ -16,9 +16,12 @@ source "$ROOT_DIR/etc/scripts/utils.sh"
 
 parse_input_args () {
 	while [[ $# -gt 0 ]]; do case $1 in
+		--enable) action="enable"; shift;;
 		-v) VERBOSE=1; shift;;
 		*) shift;;
 	esac; done
+
+	[[ -z ${action:-""} ]] && action="disable" || true
 }
 
 disable_user_services () {
@@ -197,10 +200,16 @@ disable_user_services () {
 		com.apple.XprotectFramework.PluginService
 	)
 
+	if [ "$action" = "disable" ]; then
+		logi "Disabling user services ..."
+	else
+		logi "Enabling user services ..."
+	fi
+
 	logi "Disabling user services ..."
 	local uid=$(id -u)
 	for service in "${user_services[@]}"; do
-		run launchctl disable "gui/$uid/$service"
+		run launchctl "$action" "gui/$uid/$service"
 	done
 
 }
@@ -274,6 +283,12 @@ disable_system_services () {
 		com.apple.XprotectFramework.PluginService
 	)
 
+	if [ "$action" = "disable" ]; then
+		logi "Disabling system services ..."
+	else
+		logi "Enabling system services ..."
+	fi
+
 	logi "Disabling system services ..."
 	local macos_major_version="$(sw_vers -productVersion | grep -o '^\d*')"
 	if [ $((macos_major_version)) -ne 26 ]; then
@@ -287,7 +302,7 @@ disable_system_services () {
 	fi
 
 	for service in "${system_services[@]}"; do
-		run sudo launchctl disable "system/$service"
+		run sudo launchctl "$action" "system/$service"
 	done
 }
 
