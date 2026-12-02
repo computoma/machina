@@ -1,0 +1,386 @@
+{
+	"name": "Retina 1440p / Desktop",
+	"AuxAudioDevice1": {
+		"prev_ver": 553648131,
+		"name": "Mic/Aux",
+		"uuid": "32d8d983-99a1-4255-8794-fd8ad9e559c4",
+		"id": "coreaudio_input_capture",
+		"versioned_id": "coreaudio_input_capture",
+		"settings": {
+			"device_id": "default"
+		},
+		"mixers": 255,
+		"sync": 0,
+		"flags": 0,
+		"volume": 1.0,
+		"balance": 0.5,
+		"enabled": true,
+		"muted": false,
+		"push-to-mute": false,
+		"push-to-mute-delay": 0,
+		"push-to-talk": false,
+		"push-to-talk-delay": 0,
+		"hotkeys": {
+			"libobs.mute": [],
+			"libobs.unmute": [],
+			"libobs.monitor-on": [],
+			"libobs.monitor-off": [],
+			"libobs.push-to-mute": [],
+			"libobs.push-to-talk": []
+		},
+		"deinterlace_mode": 0,
+		"deinterlace_field_order": 0,
+		"monitoring_type": 0,
+		"monitoring_enabled": false,
+		"private_settings": {},
+		"filters": [
+			{
+				"prev_ver": 553648131,
+				"name": "Noise Suppression",
+				"uuid": "22049cbc-2cec-442a-867e-4410752e3bab",
+				"id": "noise_suppress_filter",
+				"versioned_id": "noise_suppress_filter_v2",
+				"settings": {},
+				"mixers": 255,
+				"sync": 0,
+				"flags": 0,
+				"volume": 1.0,
+				"balance": 0.5,
+				"enabled": true,
+				"muted": false,
+				"push-to-mute": false,
+				"push-to-mute-delay": 0,
+				"push-to-talk": false,
+				"push-to-talk-delay": 0,
+				"hotkeys": {},
+				"deinterlace_mode": 0,
+				"deinterlace_field_order": 0,
+				"monitoring_type": 0,
+				"monitoring_enabled": false,
+				"private_settings": {}
+			}
+		]
+	},
+	"sources": [
+		{
+			"prev_ver": 553648131,
+			"name": "Screen",
+			"uuid": "a865d67b-7295-402c-b47f-265d2c64423a",
+			"id": "screen_capture",
+			"versioned_id": "screen_capture",
+			"settings": {
+				"display_uuid": "FFFAABC3-4260-49D4-B8F8-54C7BF888DF7"
+			},
+			"mixers": 255,
+			"sync": 0,
+			"flags": 0,
+			"volume": 1.0,
+			"balance": 0.5,
+			"enabled": true,
+			"muted": false,
+			"push-to-mute": false,
+			"push-to-mute-delay": 0,
+			"push-to-talk": false,
+			"push-to-talk-delay": 0,
+			"hotkeys": {
+				"libobs.mute": [],
+				"libobs.unmute": [],
+				"libobs.monitor-on": [],
+				"libobs.monitor-off": [],
+				"libobs.push-to-mute": [],
+				"libobs.push-to-talk": []
+			},
+			"deinterlace_mode": 0,
+			"deinterlace_field_order": 0,
+			"monitoring_type": 0,
+			"monitoring_enabled": false,
+			"private_settings": {}
+		},
+		{
+			"prev_ver": 553648131,
+			"name": "Camera / Studio Display",
+			"uuid": "47d9d31e-a5aa-4803-a9fe-c4394c04eb61",
+			"id": "macos-avcapture",
+			"versioned_id": "macos-avcapture",
+			"settings": {
+				"device_name": "Studio Display Camera",
+				"device": "0x2114000015bc0000",
+				"preset": "AVCaptureSessionPresetMedium"
+			},
+			"mixers": 255,
+			"sync": 0,
+			"flags": 0,
+			"volume": 1.0,
+			"balance": 0.5,
+			"enabled": true,
+			"muted": false,
+			"push-to-mute": false,
+			"push-to-mute-delay": 0,
+			"push-to-talk": false,
+			"push-to-talk-delay": 0,
+			"hotkeys": {
+				"libobs.mute": [],
+				"libobs.unmute": [],
+				"libobs.monitor-on": [],
+				"libobs.monitor-off": [],
+				"libobs.push-to-mute": [],
+				"libobs.push-to-talk": []
+			},
+			"deinterlace_mode": 0,
+			"deinterlace_field_order": 0,
+			"monitoring_type": 0,
+			"monitoring_enabled": false,
+			"private_settings": {},
+			"filters": [
+				{
+					"prev_ver": 553648131,
+					"name": "Image Mask/Blend",
+					"uuid": "d72d4159-a9fa-4d83-9fec-2a7642dbf51d",
+					"id": "mask_filter",
+					"versioned_id": "mask_filter_v2",
+					"settings": {
+						"image_path": "/Volumes/D1/Documents/Misc/obs-mask.png"
+					},
+					"mixers": 0,
+					"sync": 0,
+					"flags": 0,
+					"volume": 1.0,
+					"balance": 0.5,
+					"enabled": true,
+					"muted": false,
+					"push-to-mute": false,
+					"push-to-mute-delay": 0,
+					"push-to-talk": false,
+					"push-to-talk-delay": 0,
+					"hotkeys": {},
+					"deinterlace_mode": 0,
+					"deinterlace_field_order": 0,
+					"monitoring_type": 0,
+					"monitoring_enabled": false,
+					"private_settings": {}
+				}
+			]
+		},
+		{
+			"prev_ver": 553648131,
+			"name": "Desktop",
+			"uuid": "4c7c8570-0a6e-44dc-a9c0-a48ccb96cb54",
+			"id": "scene",
+			"versioned_id": "scene",
+			"settings": {
+				"id_counter": 2,
+				"custom_size": false,
+				"items": [
+					{
+						"name": "Screen",
+						"source_uuid": "a865d67b-7295-402c-b47f-265d2c64423a",
+						"visible": true,
+						"locked": true,
+						"rot": 0.0,
+						"scale_ref": {
+							"x": 2560.0,
+							"y": 1440.0
+						},
+						"align": 5,
+						"bounds_type": 2,
+						"bounds_align": 0,
+						"bounds_crop": false,
+						"crop_left": 0,
+						"crop_top": 0,
+						"crop_right": 0,
+						"crop_bottom": 0,
+						"id": 1,
+						"group_item_backup": false,
+						"pos": {
+							"x": 0.0,
+							"y": 0.0
+						},
+						"pos_rel": {
+							"x": -1.7777777910232544,
+							"y": -1.0
+						},
+						"scale": {
+							"x": 1.0,
+							"y": 1.0
+						},
+						"scale_rel": {
+							"x": 1.0,
+							"y": 1.0
+						},
+						"bounds": {
+							"x": 2560.0,
+							"y": 1440.0
+						},
+						"bounds_rel": {
+							"x": 3.555555582046509,
+							"y": 2.0
+						},
+						"scale_filter": "disable",
+						"blend_method": "default",
+						"blend_type": "normal",
+						"show_transition": {
+							"duration": 300
+						},
+						"hide_transition": {
+							"duration": 300
+						},
+						"private_settings": {}
+					},
+					{
+						"name": "Camera / Studio Display",
+						"source_uuid": "47d9d31e-a5aa-4803-a9fe-c4394c04eb61",
+						"visible": true,
+						"locked": true,
+						"rot": 0.0,
+						"scale_ref": {
+							"x": 2560.0,
+							"y": 1440.0
+						},
+						"align": 5,
+						"bounds_type": 0,
+						"bounds_align": 0,
+						"bounds_crop": false,
+						"crop_left": 0,
+						"crop_top": 0,
+						"crop_right": 0,
+						"crop_bottom": 0,
+						"id": 2,
+						"group_item_backup": false,
+						"pos": {
+							"x": 2560.0,
+							"y": 1080.0
+						},
+						"pos_rel": {
+							"x": 1.7777777910232544,
+							"y": 0.5
+						},
+						"scale": {
+							"x": -1.0,
+							"y": 1.0
+						},
+						"scale_rel": {
+							"x": -1.0,
+							"y": 1.0
+						},
+						"bounds": {
+							"x": 0.0,
+							"y": 0.0
+						},
+						"bounds_rel": {
+							"x": 0.0,
+							"y": 0.0
+						},
+						"scale_filter": "disable",
+						"blend_method": "default",
+						"blend_type": "normal",
+						"show_transition": {
+							"id": "fade_transition",
+							"versioned_id": "fade_transition",
+							"name": "Camera / Studio Display Show Transition",
+							"transition": {},
+							"duration": 300
+						},
+						"hide_transition": {
+							"id": "fade_transition",
+							"versioned_id": "fade_transition",
+							"name": "Camera / Studio Display Hide Transition",
+							"transition": {},
+							"duration": 300
+						},
+						"private_settings": {}
+					}
+				]
+			},
+			"mixers": 0,
+			"sync": 0,
+			"flags": 0,
+			"volume": 1.0,
+			"balance": 0.5,
+			"enabled": true,
+			"muted": false,
+			"push-to-mute": false,
+			"push-to-mute-delay": 0,
+			"push-to-talk": false,
+			"push-to-talk-delay": 0,
+			"hotkeys": {
+				"OBSBasic.SelectScene": [],
+				"libobs.show_scene_item.1": [],
+				"libobs.hide_scene_item.1": [],
+				"libobs.show_scene_item.2": [],
+				"libobs.hide_scene_item.2": []
+			},
+			"deinterlace_mode": 0,
+			"deinterlace_field_order": 0,
+			"monitoring_type": 0,
+			"monitoring_enabled": false,
+			"canvas_uuid": "6c69626f-6273-4c00-9d88-c5136d61696e",
+			"private_settings": {}
+		}
+	],
+	"groups": [],
+	"scene_order": [
+		{
+			"name": "Desktop"
+		}
+	],
+	"current_scene": "Desktop",
+	"current_program_scene": "Desktop",
+	"canvases": [],
+	"current_transition": "Fade",
+	"transition_duration": 300,
+	"transitions": [],
+	"quick_transitions": [
+		{
+			"name": "Cut",
+			"duration": 300,
+			"hotkeys": [],
+			"id": 1,
+			"fade_to_black": false
+		},
+		{
+			"name": "Fade",
+			"duration": 300,
+			"hotkeys": [],
+			"id": 2,
+			"fade_to_black": false
+		},
+		{
+			"name": "Fade",
+			"duration": 300,
+			"hotkeys": [],
+			"id": 3,
+			"fade_to_black": true
+		}
+	],
+	"saved_projectors": [],
+	"preview_locked": false,
+	"scaling_enabled": false,
+	"scaling_level": -12,
+	"scaling_off_x": 0.0,
+	"scaling_off_y": 0.0,
+	"virtual-camera": {
+		"type2": 3
+	},
+	"modules": {
+		"scripts-tool": [],
+		"output-timer": {
+			"streamTimerHours": 0,
+			"streamTimerMinutes": 0,
+			"streamTimerSeconds": 30,
+			"recordTimerHours": 0,
+			"recordTimerMinutes": 0,
+			"recordTimerSeconds": 30,
+			"autoStartStreamTimer": false,
+			"autoStartRecordTimer": false,
+			"pauseRecordTimer": true
+		},
+		"auto-scene-switcher": {
+			"interval": 300,
+			"non_matching_scene": "",
+			"switch_if_not_matching": false,
+			"active": false,
+			"switches": []
+		}
+	},
+	"version": 2
+}

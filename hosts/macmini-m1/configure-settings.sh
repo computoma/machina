@@ -17,8 +17,8 @@ readonly ALTTAB_FILE="$ROOT_DIR/etc/macos/${ALTTAB_KEY}.plist"
 readonly MACMOUSEFIX_KEY="com.nuebling.mac-mouse-fix"
 readonly MACMOUSEFIX_FILE="$ROOT_DIR/etc/macos/${MACMOUSEFIX_KEY}.plist"
 readonly MACMOUSEFIX_FILE_SOURCE="$HOME/Library/Application Support/${MACMOUSEFIX_KEY}/config.plist"
-# readonly OBS_DIR="$SCRIPT_DIR/etc/obs/"
-# readonly OBS_DIR_SOURCE="$HOME/Library/Application Support/obs-studio/basic"
+readonly OBS_DIR="$SCRIPT_DIR/etc/obs/"
+readonly OBS_DIR_SOURCE="$HOME/Library/Application Support/obs-studio/basic"
 
 # By default this script will install the settings.
 # Call it with the `--save` switch to have it export the settings instead.
@@ -37,8 +37,8 @@ install_app_settings () {
 	run defaults import "$ACTMON_KEY" "$ACTMON_FILE"
 	run defaults import "$ALTTAB_KEY" "$ALTTAB_FILE"
 	run cp "$MACMOUSEFIX_FILE" "$MACMOUSEFIX_FILE_SOURCE"
-	# run rm -rf "$OBS_DIR_SOURCE"/*
-	# run cp -R "$OBS_DIR"* "$OBS_DIR_SOURCE"
+	run rm -rf "$OBS_DIR_SOURCE"/*
+	run cp -R "$OBS_DIR"* "$OBS_DIR_SOURCE"
 	return 0
 }
 
@@ -48,9 +48,9 @@ save_app_settings () {
 	run defaults export "$ACTMON_KEY" "$ACTMON_FILE"
 	run defaults export "$ALTTAB_KEY" "$ALTTAB_FILE"
 	run cp "$MACMOUSEFIX_FILE_SOURCE" "$MACMOUSEFIX_FILE"
-	# run rm -rf "$OBS_DIR"
-	# run cp -R "$OBS_DIR_SOURCE" "$OBS_DIR"
-	# run find "$OBS_DIR" -name "*.bak" -type f -delete
+	run rm -rf "$OBS_DIR"
+	run cp -R "$OBS_DIR_SOURCE" "$OBS_DIR"
+	run find "$OBS_DIR" -name "*.bak" -type f -delete
 	return 0
 }
 
