@@ -35,7 +35,9 @@ run launchctl setenv CODEX_SPARKLE_ENABLED false
 if ! grep -q "$MAIN_PREFIX/bin/bash" /etc/shells; then
 	logi "Update the list of available shells ..."
 	run echo "$MAIN_PREFIX/bin/bash" | run sudo tee -a /etc/shells
-	run echo "$MAIN_PREFIX/bin/fish" | run sudo tee -a /etc/shells
+	if which -q fish; then
+		run echo "$MAIN_PREFIX/bin/fish" | run sudo tee -a /etc/shells
+	fi
 fi
 
 if grep -q "$MAIN_PREFIX/bin/bash" /etc/shells &&
