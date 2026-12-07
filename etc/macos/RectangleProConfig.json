@@ -1,0 +1,176 @@
+{
+	"bundleId": "com.knollsoft.Hookshot",
+	"defaults": {
+		"SUEnableAutomaticChecks": {
+			"bool": false
+		},
+		"allowAnyShortcut": {
+			"bool": false
+		},
+		"appSpecs": {
+			"string": "[{\"id\":43,\"loc\":0,\"isGroup\":true,\"name\":\"MacBook Neo \\\/ Default\",\"children\":[{\"y\":\"77\",\"x\":\"338\",\"loc\":9,\"bundleId\":\"com.mitchellh.ghostty\",\"id\":530,\"displayFrame\":[[0,0],[1408,881]],\"title\":\"gaAhGwwIqgS6asDdV4KuhfeenCCTUTk9V66e1Ak=\",\"otherAppOperation\":1,\"w\":\"924\",\"display\":-3,\"h\":\"572\"},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"460\",\"h\":\"783\",\"bundleId\":\"dev.zed.Zed\",\"id\":531,\"title\":\"0C4GpBtlY6Dvp92DO0VhedUphECjI2ab2qLsk5s4wNVs4Ec=\",\"display\":-3,\"w\":\"835\",\"y\":\"54\",\"loc\":9},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"132\",\"h\":\"620\",\"bundleId\":\"com.brave.Browser\",\"id\":532,\"title\":\"Qb3eg4wW0QsibxFmG1QIOf7iu5lCdFToS3xpeJPoixsg3TKnAZImWCAjuPZgZOmViu5bRDJAL6UkrYyF2g==\",\"display\":-3,\"w\":\"1078\",\"y\":\"147\",\"loc\":9},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"266\",\"h\":\"619\",\"bundleId\":\"com.openai.codex\",\"id\":533,\"title\":\"ov6iyGoEhGv1UZHIn5Y1KhfKX3EaihdAkKcdHpkHvMOxfVQ=\",\"display\":-3,\"w\":\"1055\",\"y\":\"100\",\"loc\":9},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"463\",\"h\":\"571\",\"bundleId\":\"com.apple.reminders\",\"id\":534,\"title\":\"4M7uL0YXaiyixObURBrwvmc1irhkmBoSaVMZKTTL9ApRRRghkA==\",\"display\":-3,\"w\":\"936\",\"y\":\"167\",\"loc\":9},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"348\",\"h\":\"507\",\"bundleId\":\"com.apple.Notes\",\"id\":535,\"title\":\"4DeoyWPt8shMInRFMEGtESfnK\\\/VO0+nkm5KAZeGEmUSFIWhc5G1JR1sDckW21mjUURs=\",\"display\":-3,\"w\":\"1000\",\"y\":\"299\",\"loc\":9},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"110\",\"h\":\"620\",\"bundleId\":\"com.brave.Browser\",\"id\":536,\"title\":\"BHrCQBypZ7DZ92ztrHZ\\\/7ptZGilQW3x3NDwEFh\\\/s\\\/hmoKJeYMZiitkTZgQ==\",\"display\":-3,\"w\":\"1078\",\"y\":\"169\",\"loc\":9},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"96\",\"h\":\"269\",\"bundleId\":\"org.m0k.transmission\",\"id\":537,\"title\":\"ZFw+nJ\\\/DTwLwje0FzCTTnEdqTDw3wmdYhU9ITEJGhvvvUmY4mAM8NQ==\",\"display\":-3,\"w\":\"643\",\"y\":\"568\",\"loc\":9},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"11\",\"h\":\"464\",\"bundleId\":\"com.apple.finder\",\"id\":538,\"title\":\"MfDc94kckCq9iNXp24ggUHDJ+s48aerSFa7kbEkdWeiMafXk34X9Kg==\",\"display\":-3,\"w\":\"920\",\"y\":\"257\",\"loc\":9},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"11\",\"h\":\"449\",\"bundleId\":\"com.apple.ActivityMonitor\",\"id\":539,\"title\":\"SUIEzHvy1i+QlRVnT5wvj05qQZIJw3+AbS6DdUJQ8eqsXeYGHyDC+ehrjA5QQaeBqg45iFPZHLjlazyJbic=\",\"display\":-3,\"w\":\"830\",\"y\":\"13\",\"loc\":9},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"609\",\"h\":\"753\",\"bundleId\":\"com.obsproject.obs-studio\",\"id\":542,\"title\":\"1kMmjaOfXcAKQGKeYreoHTiZLh\\\/3uN0Ht\\\/gOkzLbELHO+n+Jbw+eDtE89C9\\\/4kZmxh1S19Rw9+BolnHobhcfoH\\\/bclPHTpQpA7ZkE0Q=\",\"display\":-3,\"w\":\"799\",\"y\":\"97\",\"loc\":9},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"93\",\"h\":\"614\",\"bundleId\":\"com.apple.Safari\",\"id\":543,\"title\":\"nW4h8yIDJVDTnHmyzmOe7jt6DHpze4cqC7rWKAqRS6Man9R6p8b8jCY7\\\/2WyD6fPw1SjWLV9\",\"display\":-3,\"w\":\"1012\",\"y\":\"98\",\"loc\":9},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"64\",\"h\":\"614\",\"bundleId\":\"com.apple.Safari\",\"id\":544,\"title\":\"weZHokwXWIRnfNENJNgSXdcKUipdvmh5ZqrPi8mTL9lYHcaLUCIoUJs6d+Ct8Biwsw==\",\"display\":-3,\"w\":\"1012\",\"y\":\"127\",\"loc\":9},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"235\",\"h\":\"481\",\"bundleId\":\"com.microsoft.VSCode\",\"id\":545,\"title\":\"IiensNN+QJ59ZHVtZg9Zov7iPKhfsRt3bipDdSaae+9kJs4=\",\"display\":-3,\"w\":\"975\",\"y\":\"341\",\"loc\":9},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"142\",\"h\":\"598\",\"bundleId\":\"com.apple.iCal\",\"id\":546,\"title\":\"tDrKMbld1SKd8yuSL\\\/2Hw+xrkl1tEPdzksGZsNEHy6032QMM\",\"display\":-3,\"w\":\"935\",\"y\":\"172\",\"loc\":9},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"125\",\"h\":\"408\",\"bundleId\":\"com.apple.calculator\",\"id\":547,\"title\":\"PF9VXCaAEp+gHgjqhlyJLFHaHQE7NxwwQI+nz9wMIllCbqrdDsI=\",\"display\":-3,\"w\":\"674\",\"y\":\"72\",\"loc\":9},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"26\",\"h\":\"498\",\"bundleId\":\"com.apple.Terminal\",\"id\":548,\"title\":\"ZnrNMd2xnAZSTEV35YzAx9KBQL+hfeEuZa0\\\/fwPW+QT09t2\\\/9mR0hsWUqBUBjw==\",\"display\":-3,\"w\":\"800\",\"y\":\"164\",\"loc\":9},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"148\",\"h\":\"560\",\"bundleId\":\"com.DanPristupov.Fork\",\"id\":549,\"title\":\"dwrNXb+ZEN8odm8VymTpydpuNDPK6JmcrePyx\\\/q+fFBVIQI=\",\"display\":-3,\"w\":\"1013\",\"y\":\"40\",\"loc\":9},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"396\",\"h\":\"600\",\"bundleId\":\"com.spotify.client\",\"id\":550,\"title\":\"lRtlhtH22B+gpCJS3yQTQeOigb0Xr\\\/Hgw\\\/pWv4hmTReuiv4GPw17hYdiyw==\",\"display\":-3,\"w\":\"993\",\"y\":\"21\",\"loc\":9},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"331\",\"h\":\"625\",\"bundleId\":\"org.whispersystems.signal-desktop\",\"id\":551,\"title\":\"8wdbbywEST7UdPTOXJmetBe9msMXIO2AP6MxkZpHXMjLAw==\",\"display\":-3,\"w\":\"501\",\"y\":\"225\",\"loc\":9},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"214\",\"h\":\"625\",\"bundleId\":\"com.apple.MobileSMS\",\"id\":552,\"title\":\"TIOprVEYRV7BcVZ\\\/KSfuJUZdpY+mzGixXeSwXcjd+x+f\",\"display\":-3,\"w\":\"434\",\"y\":\"225\",\"loc\":9},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"654\",\"h\":\"625\",\"bundleId\":\"com.apple.systempreferences\",\"id\":553,\"title\":\"eUYkfvK8llXr6apn+m6Ws+ZFYeNxPzCwcPEEnw==\",\"display\":-3,\"w\":\"723\",\"y\":\"225\",\"loc\":9},{\"displayFrame\":[[0,0],[1408,881]],\"otherAppOperation\":1,\"x\":\"1140\",\"h\":\"509\",\"bundleId\":\"com.coconut-flavour.coconutBattery\",\"id\":554,\"title\":\"nedxw0sPh++VFaCHoHDQbO4LExfPoFLDIo0U034MUl\\\/36ELB6HbiDDLBZM8=\",\"display\":-3,\"w\":\"261\",\"y\":\"5\",\"loc\":9}],\"otherAppOperation\":1},{\"id\":442,\"loc\":0,\"isGroup\":true,\"name\":\"Retina 1080p\",\"children\":[{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"0\",\"h\":\"449\",\"bundleId\":\"com.apple.ActivityMonitor\",\"id\":1165,\"title\":\"hGr\\\/JQnjc+n1zp0qqSwBbQgQh39hA+SxEp4y8vUc4vhKpp0xwNUO+HFBssoCe6lAeY\\\/6qqUs51uBhEzZ1Wc=\",\"display\":-3,\"w\":\"830\",\"y\":\"0\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"1132\",\"h\":\"712\",\"bundleId\":\"com.obsproject.obs-studio\",\"id\":1166,\"title\":\"31XDxHgOYckrknghhZaT79W1XV37s6s7B5BR4MxmsE83UTom5bE7j5u2DGKhRVSwFDgGp58PHerLo6Hz1577\\\/v7QywIDUOt4289GPY5D4\\\/pMhXj\\\/bMej8IsWY\\\/Q8uDA=\",\"display\":-3,\"w\":\"788\",\"y\":\"337\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"776\",\"h\":\"619\",\"bundleId\":\"com.openai.codex\",\"id\":1167,\"title\":\"jZGZ49BGgXH1PirFj1RpF0EurJCqJFOrGuWrk\\\/U1TX4W6SQ=\",\"display\":-3,\"w\":\"1055\",\"y\":\"204\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"337\",\"h\":\"269\",\"bundleId\":\"org.m0k.transmission\",\"id\":1170,\"title\":\"VndluZms3H+5Fn6K+Be3Tyf0RVWpKGBPxJMhjv3P1XOGYW6nzeDObg==\",\"display\":-3,\"w\":\"679\",\"y\":\"756\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"203\",\"h\":\"620\",\"bundleId\":\"com.brave.Browser\",\"id\":1171,\"title\":\"UaLHuqYOCiNvuiZDp+RZF5rJAOIzhNoE5gbea2Yk0HLwuWWHBL6T+jYPIZMDoukx\\\/rre63otiEqWMteVlw==\",\"display\":-3,\"w\":\"1053\",\"y\":\"337\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"449\",\"h\":\"572\",\"bundleId\":\"com.mitchellh.ghostty\",\"id\":1172,\"title\":\"os5GjRjPLDtUWqU8J1\\\/XRcLlgYW0F03pjFQa+PE=\",\"display\":-3,\"w\":\"924\",\"y\":\"295\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"255\",\"h\":\"560\",\"bundleId\":\"com.DanPristupov.Fork\",\"id\":1173,\"title\":\"jRgcqEsatScKbVMxUbtN2BoMzbfmWZroig7Dxvmx0GgfVBw=\",\"display\":-3,\"w\":\"1013\",\"y\":\"92\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"181\",\"h\":\"620\",\"bundleId\":\"com.brave.Browser\",\"id\":1174,\"title\":\"i4EvfkY+k01L22FffcAdteNTVPqBspIgvp\\\/knG5LXKSJuaEyEgJUETDvmw==\",\"display\":-3,\"w\":\"1053\",\"y\":\"359\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"34\",\"h\":\"498\",\"bundleId\":\"com.apple.Terminal\",\"id\":1175,\"title\":\"MeV7iI4e65i9dJbC0rMYFUUzXuyByzmOcfJawIkwLTKz3M3K+hb0F12djrbw\",\"display\":-3,\"w\":\"800\",\"y\":\"212\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"886\",\"h\":\"949\",\"bundleId\":\"dev.zed.Zed\",\"id\":1176,\"title\":\"zGd7f74vywwjO7w2B6Z\\\/HtJOhX7VDi69Li+VLKl0VlYaYU8=\",\"display\":-3,\"w\":\"821\",\"y\":\"84\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"440\",\"h\":\"481\",\"bundleId\":\"com.microsoft.VSCode\",\"id\":1177,\"title\":\"MNXxZmvahkWY1jgro+TJdJSJ1yt\\\/ACgVSnH3lKp0gRYc6LU=\",\"display\":-3,\"w\":\"975\",\"y\":\"516\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"909\",\"h\":\"600\",\"bundleId\":\"com.spotify.client\",\"id\":1178,\"title\":\"BfWZ0WLDzhz\\\/45tMOzrWu8knL+knw91wCbQ4v32CtkYqqWpjzOF7PM5BMw==\",\"display\":-3,\"w\":\"993\",\"y\":\"17\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"852\",\"h\":\"507\",\"bundleId\":\"com.apple.Notes\",\"id\":1179,\"title\":\"\\\/qDshRqnZ+StzS8sNCn1EjYb\\\/0RD3aGnrY2xJi\\\/mo22ZmCkTA7nGIF5DfYH6fZunVNA=\",\"display\":-3,\"w\":\"1000\",\"y\":\"504\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"1020\",\"h\":\"549\",\"bundleId\":\"com.apple.reminders\",\"id\":1180,\"title\":\"a03V4a20pGTCNaKC0gRRM53sSYYKxNtH4gd1pEN1gVqogLkppA==\",\"display\":-3,\"w\":\"885\",\"y\":\"401\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"1143\",\"h\":\"625\",\"bundleId\":\"com.apple.systempreferences\",\"id\":1181,\"title\":\"Omm2Ea8TpUwK9PSnCJewLpm2TadwXLeFGV9\\\/ww==\",\"display\":-3,\"w\":\"723\",\"y\":\"424\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"1652\",\"h\":\"509\",\"bundleId\":\"com.coconut-flavour.coconutBattery\",\"id\":1182,\"title\":\"jMtbvDzuQBQQUGcDOGjpERZPowHVp\\\/Hqv+JrhizdLhtQOGzfxm9reXHqteY=\",\"display\":-3,\"w\":\"261\",\"y\":\"6\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"813\",\"h\":\"625\",\"bundleId\":\"org.whispersystems.signal-desktop\",\"id\":1183,\"title\":\"ioT1vxR\\\/MBhKZlAMGBOAtavGabO2PT+NdvB8EFQd7ZMk4w==\",\"display\":-3,\"w\":\"501\",\"y\":\"424\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"702\",\"h\":\"625\",\"bundleId\":\"com.apple.MobileSMS\",\"id\":1184,\"title\":\"s30DIHSRT0wjGykugR4HrpkBc2+LO0LiqX+gMWxTXsPe\",\"display\":-3,\"w\":\"434\",\"y\":\"424\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"141\",\"h\":\"598\",\"bundleId\":\"com.apple.iCal\",\"id\":1185,\"title\":\"ODGyMacYGFPJIzsoxXmPoCQMjRnVq7t0ZY0ybVjQI2p5CPd9\",\"display\":-3,\"w\":\"935\",\"y\":\"331\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"115\",\"h\":\"408\",\"bundleId\":\"com.apple.calculator\",\"id\":1186,\"title\":\"gEJHEdnh+OhXtqNGyTmg3dT4pxoSGfMoOOxayzAJY8p4xgLEwUI=\",\"display\":-3,\"w\":\"674\",\"y\":\"173\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"10\",\"h\":\"464\",\"bundleId\":\"com.apple.finder\",\"id\":1187,\"title\":\"ZU2LFpE7TB18bezJDH2oMI8N9IEp5yoH5OXagZ2oyqdfcu\\\/87S6l\\\/w==\",\"display\":-3,\"w\":\"920\",\"y\":\"301\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"90\",\"h\":\"614\",\"bundleId\":\"com.apple.Safari\",\"id\":1188,\"title\":\"s3XxixJESGT7SWAJjo3XxJOB\\\/BofaoDTTJhJ6P9w+96fwyyDDnk\\\/+erZLteFT46tdX448X\\\/M\",\"display\":-3,\"w\":\"1012\",\"y\":\"235\",\"loc\":9},{\"displayFrame\":[[0,0],[1920,1080]],\"otherAppOperation\":1,\"x\":\"61\",\"h\":\"614\",\"bundleId\":\"com.apple.Safari\",\"id\":1189,\"title\":\"ofRnb7VSg1tRGZ3H\\\/eSWIS+TmCZrm2YxF8fsKfOCLMaBCzH337gtceF7pPEB2vqVLQ==\",\"display\":-3,\"w\":\"1012\",\"y\":\"264\",\"loc\":9}],\"otherAppOperation\":1},{\"id\":658,\"loc\":0,\"isGroup\":true,\"name\":\"Retina 1440p\",\"children\":[{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"7\",\"h\":\"449\",\"bundleId\":\"com.apple.ActivityMonitor\",\"id\":1895,\"title\":\"LVFH2vIBFQY5K1amlkam\\\/De05unQPHydMEGXv9p5Qjp6xp68W3ypBF+RYTNYpDDZ7v5XfPsWXK9Ks2rMZ04=\",\"display\":-3,\"w\":\"833\",\"y\":\"9\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"728\",\"h\":\"552\",\"bundleId\":\"com.microsoft.VSCode\",\"id\":1896,\"title\":\"OdkoxrYrlIHLOM7lxILLGXF\\\/AciQIMZqK3yJT9ovESgZVu8=\",\"display\":-3,\"w\":\"946\",\"y\":\"774\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"1703\",\"h\":\"713\",\"bundleId\":\"com.obsproject.obs-studio\",\"id\":1897,\"title\":\"hDAKQvl837VGqYUl0pwzx62wtLjvqM9nzTtlFULudVDDxWlq7KVpZ+gFw8R7qQfjJBYlagIYIr8Qm+0CcEoizrBIkiwahEomw3Z5Kr8P1vgumlPsdDWNefueTfU9esc=\",\"display\":-3,\"w\":\"857\",\"y\":\"696\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"1801\",\"h\":\"625\",\"bundleId\":\"com.apple.systempreferences\",\"id\":1898,\"title\":\"MNqKN71vrUqS++u+w9YZf80sjqYk9GG+CyTGgw==\",\"display\":-3,\"w\":\"723\",\"y\":\"784\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"19\",\"h\":\"725\",\"bundleId\":\"com.apple.freeform\",\"id\":1899,\"title\":\"oSCtEK6nfzscs3nHiD96OA44tGDu22lglVC6Q0RI1zvWY9HySDU=\",\"display\":-3,\"w\":\"660\",\"y\":\"552\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"199\",\"h\":\"269\",\"bundleId\":\"org.m0k.transmission\",\"id\":1900,\"title\":\"0nuX7BpI8dmUCYPVmyWMSKLhfDJGdo64+LZRhDPkwUBwfpYL+jsoMg==\",\"display\":-3,\"w\":\"688\",\"y\":\"882\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"180\",\"h\":\"608\",\"bundleId\":\"com.DanPristupov.Fork\",\"id\":1901,\"title\":\"Gj6sK7FaxsSJ2kT6oUujibgqmVVjiqJcqJyB2caq5efyzfM=\",\"display\":-3,\"w\":\"1024\",\"y\":\"347\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"123\",\"h\":\"598\",\"bundleId\":\"com.apple.iCal\",\"id\":1902,\"title\":\"v3Lr2mXIF65XoG\\\/yig2Nkt15i4K++IkDzx0B+aHPmQZ7bp7G\",\"display\":-3,\"w\":\"935\",\"y\":\"526\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"106\",\"h\":\"408\",\"bundleId\":\"com.apple.calculator\",\"id\":1903,\"title\":\"7jgiL8kwZto+BoGRXwMgnXf7V6XsZ\\\/AQhSBPfWGs5dS1sLkfg2A=\",\"display\":-3,\"w\":\"674\",\"y\":\"392\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"1158\",\"h\":\"1305\",\"bundleId\":\"dev.zed.Zed\",\"id\":1904,\"title\":\"z2bnZqtgA04KsNgbKF\\\/I8QPAHtAKZswo\\\/2J3KC4ZGw7Iosc=\",\"display\":-3,\"w\":\"1218\",\"y\":\"95\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"35\",\"h\":\"498\",\"bundleId\":\"com.apple.Terminal\",\"id\":1905,\"title\":\"14yopYuBJIm6xxBTx5iZlkpo9Muhyk2YcuVx80gmIVGGn0ZbYgfczprFwllv7w==\",\"display\":-3,\"w\":\"800\",\"y\":\"430\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"604\",\"h\":\"572\",\"bundleId\":\"com.mitchellh.ghostty\",\"id\":1906,\"title\":\"GRBJQhT5lndIneYJQKfbJsqyhZf8mfPsBTTn6G0=\",\"display\":-3,\"w\":\"924\",\"y\":\"684\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"1542\",\"h\":\"600\",\"bundleId\":\"com.spotify.client\",\"id\":1907,\"title\":\"JMkekWkx+K5qdXEDz2u90vR\\\/1xG5JaeELuZ0yPRMLqv8R1vDSydfNCJ+Rw==\",\"display\":-3,\"w\":\"1002\",\"y\":\"16\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"1626\",\"h\":\"625\",\"bundleId\":\"org.whispersystems.signal-desktop\",\"id\":1908,\"title\":\"aDCIzo5JbBKEZkYSSbHIPnjXG6H\\\/SYFvS5\\\/U6LYgRO+yRg==\",\"display\":-3,\"w\":\"512\",\"y\":\"784\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"1095\",\"h\":\"745\",\"bundleId\":\"com.openai.codex\",\"id\":1909,\"title\":\"CC8Q5Dn7ODHv+3pbDIkpLolt5bRCnVk5COOt\\\/UhRonhG+Ac=\",\"display\":-3,\"w\":\"1382\",\"y\":\"432\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"1501\",\"h\":\"649\",\"bundleId\":\"com.apple.Notes\",\"id\":1910,\"title\":\"S5iitW6AcLap\\\/qtrxE7l5s\\\/D0i5U1\\\/Sbg4BdeLOoWG9uNBewcDJytGtlO3PLt1z11H0=\",\"display\":-3,\"w\":\"1007\",\"y\":\"709\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"1519\",\"h\":\"589\",\"bundleId\":\"com.apple.reminders\",\"id\":1911,\"title\":\"ZCB7xmjBm\\\/jT20nHa9uzj4wiSTWtf4DqIrF52LSl9fXdXRR8YQ==\",\"display\":-3,\"w\":\"958\",\"y\":\"658\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"1475\",\"h\":\"625\",\"bundleId\":\"com.apple.MobileSMS\",\"id\":1912,\"title\":\"fHKrz2A4peML9na4PyUsClwxqz6LY+AMx6ba2bk6N6Ku\",\"display\":-3,\"w\":\"434\",\"y\":\"784\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"93\",\"h\":\"616\",\"bundleId\":\"com.apple.Safari\",\"id\":1913,\"title\":\"Yo+NtREr3bqtn+YyCs4ZRKTFP0+k4K+b+tDYPFnVo7OUQzclDwEjGQuasz5UPJ0B8gfq7cHN\",\"display\":-3,\"w\":\"1012\",\"y\":\"454\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"64\",\"h\":\"616\",\"bundleId\":\"com.apple.Safari\",\"id\":1914,\"title\":\"9uyDFSjaN0CeFFltHhYQhBSZy5UZoG\\\/s1Mhp\\\/XLFgk8RxoLk2w0Awv\\\/fKdEZc9UFPQ==\",\"display\":-3,\"w\":\"1012\",\"y\":\"483\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"358\",\"h\":\"717\",\"bundleId\":\"com.brave.Browser\",\"id\":1915,\"title\":\"3yKYj2KzWm9T2gD4yoNj\\\/\\\/M27ZreBWd5sGyEZpbyk\\\/+1+80tpOHAEg1flxHCE\\\/rUbsIK8yEYyAtGxlcL+w==\",\"display\":-3,\"w\":\"1066\",\"y\":\"627\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"336\",\"h\":\"717\",\"bundleId\":\"com.brave.Browser\",\"id\":1916,\"title\":\"qFbE1bjmnad\\\/waRWYZRWtf\\\/H0Bpt98UYrvLwyspKLMsxfy9\\\/qPBEZ+J0DA==\",\"display\":-3,\"w\":\"1066\",\"y\":\"649\",\"loc\":9},{\"displayFrame\":[[0,0],[2560,1440]],\"otherAppOperation\":1,\"x\":\"10\",\"h\":\"464\",\"bundleId\":\"com.apple.finder\",\"id\":1917,\"title\":\"5Lk74TFS3MCPIeypWk1tt5hVRLS+MzNRh9jpvb9qDeQAwg+IhFCgbg==\",\"display\":-3,\"w\":\"920\",\"y\":\"507\",\"loc\":9}],\"otherAppOperation\":1}]"
+		},
+		"autoRestartOnWake": {
+			"bool": false
+		},
+		"gestures": {
+			"string": "[35,{\"trail\":0,\"flags\":0},5,{\"trail\":4,\"flags\":0},4,{\"trail\":3,\"flags\":0}]"
+		},
+		"hideMenubarIcon": {
+			"bool": false
+		},
+		"iCloudSync": {
+			"int": 0
+		},
+		"landscapeSnapAreas": {
+			"string": "[7,{\"compound\":-4},8,{\"action\":14},5,{\"compound\":-3},3,{\"action\":16},6,{\"action\":13},1,{\"action\":15},4,{\"compound\":-2},2,{\"action\":2}]"
+		},
+		"manualSpecs": {
+			"string": "[]"
+		},
+		"menuCategoryVisibility": {
+			"string": "{\"10\":{\"shown\":false,\"shownAsSubmenu\":false},\"11\":{\"shown\":false,\"shownAsSubmenu\":true},\"12\":{\"shown\":false,\"shownAsSubmenu\":false},\"13\":{\"shown\":false,\"shownAsSubmenu\":true},\"14\":{\"shown\":false,\"shownAsSubmenu\":true},\"19\":{\"shown\":false,\"shownAsSubmenu\":true},\"24\":{\"shown\":true,\"shownAsSubmenu\":false},\"3\":{\"shown\":false,\"shownAsSubmenu\":true},\"4\":{\"shown\":false,\"shownAsSubmenu\":false},\"5\":{\"shown\":false,\"shownAsSubmenu\":false},\"6\":{\"shown\":false,\"shownAsSubmenu\":false},\"8\":{\"shown\":false,\"shownAsSubmenu\":false}}"
+		},
+		"saveLayoutShortcut": {
+			"string": "null"
+		},
+		"stashEnabled": {
+			"int": 0
+		},
+		"windowSnapping": {
+			"bool": false
+		}
+	},
+	"shortcuts": {
+		"bottomHalf": {
+			"keyCode": 125,
+			"modifierFlags": 786432
+		},
+		"bottomLeft": {
+			"keyCode": 38,
+			"modifierFlags": 786432
+		},
+		"bottomRight": {
+			"keyCode": 40,
+			"modifierFlags": 786432
+		},
+		"center": {
+			"keyCode": 8,
+			"modifierFlags": 786432
+		},
+		"centerThird": {
+			"keyCode": 3,
+			"modifierFlags": 786432
+		},
+		"centerTwoThirds": {
+			"keyCode": 15,
+			"modifierFlags": 786432
+		},
+		"cycleStashed": {
+			"keyCode": 39,
+			"modifierFlags": 1703936
+		},
+		"firstThird": {
+			"keyCode": 2,
+			"modifierFlags": 786432
+		},
+		"firstTwoThirds": {
+			"keyCode": 14,
+			"modifierFlags": 786432
+		},
+		"larger": {
+			"keyCode": 24,
+			"modifierFlags": 786432
+		},
+		"lastThird": {
+			"keyCode": 5,
+			"modifierFlags": 786432
+		},
+		"lastTwoThirds": {
+			"keyCode": 17,
+			"modifierFlags": 786432
+		},
+		"leftHalf": {
+			"keyCode": 123,
+			"modifierFlags": 786432
+		},
+		"maximize": {
+			"keyCode": 36,
+			"modifierFlags": 786432
+		},
+		"maximizeHeight": {
+			"keyCode": 126,
+			"modifierFlags": 917504
+		},
+		"nextDisplay": {
+			"keyCode": -1,
+			"modifierFlags": 0
+		},
+		"nextDisplayCentered": {
+			"keyCode": -1,
+			"modifierFlags": 0
+		},
+		"prevDisplayCentered": {
+			"keyCode": -1,
+			"modifierFlags": 0
+		},
+		"previousDisplay": {
+			"keyCode": -1,
+			"modifierFlags": 0
+		},
+		"restore": {
+			"keyCode": 51,
+			"modifierFlags": 786432
+		},
+		"rightHalf": {
+			"keyCode": 124,
+			"modifierFlags": 786432
+		},
+		"smaller": {
+			"keyCode": 27,
+			"modifierFlags": 786432
+		},
+		"stashDown": {
+			"keyCode": 125,
+			"modifierFlags": 1703936
+		},
+		"stashLeft": {
+			"keyCode": 123,
+			"modifierFlags": 1703936
+		},
+		"stashRight": {
+			"keyCode": 124,
+			"modifierFlags": 1703936
+		},
+		"stashUp": {
+			"keyCode": 126,
+			"modifierFlags": 1703936
+		},
+		"toggleStashed": {
+			"keyCode": 41,
+			"modifierFlags": 1703936
+		},
+		"topHalf": {
+			"keyCode": 126,
+			"modifierFlags": 786432
+		},
+		"topLeft": {
+			"keyCode": 32,
+			"modifierFlags": 786432
+		},
+		"topRight": {
+			"keyCode": 34,
+			"modifierFlags": 786432
+		},
+		"unstash": {
+			"keyCode": 44,
+			"modifierFlags": 1703936
+		},
+		"unstashAll": {
+			"keyCode": 47,
+			"modifierFlags": 1703936
+		}
+	},
+	"timestamp": 818316854.045897,
+	"version": "249"
+}
