@@ -166,14 +166,42 @@ function reset_alttab_trial --description ""
 	set --local value (gdate +%s.%N)
 
 	echo "Killing $appname ..."
-	killall AltTab
+	killall "$appname"
 	sleep 1
 
 	echo "Resetting the trial's key ..."
 	defaults write "$domain" "$key" -string "$value"
 
 	echo "Restarting $appname ..."
-	open -a AltTab
+	open -a "$appname"
+end
+
+function reset_rectangle_trial --description ""
+	set --local appname "Rectangle Pro"
+	set --local domain "com.knollsoft.Hookshot"
+
+	echo "Exiting $appname ..."
+	osascript -e "tell application id \"$domain\" to quit"
+	sleep 2
+
+	echo "Resetting app data ..."
+	defaults delete "$domain"
+	rm -rf "$HOME/Library/Application Support/$appname"
+	rm -rf "$HOME/Library/Application Support/CloudDocs/session/containers/iCloud.$domain.plist"
+	rm -rf "$HOME~/Library/Caches/$domain"
+	rm -rf "$HOME/Library/Cookies/$domain.binarycookies"
+	rm -rf "$HOME/Library/HTTPStorages/$domain"
+	rm -rf "$HOME~/Library/HTTPStorages/$domain.binarycookies"
+	rm -rf "$HOME/Library/Preferences/$domain.plist"
+	rm -rf "$HOME/Library/Saved Application State/$domain.savedState"
+	killall cfprefsd
+	sleep 2
+
+	echo "Configuring and restarting $appname ..."
+	mkdir -p "$HOME/Library/Application Support/Rectangle Pro"
+	cp "$CODE/computoma/machina/etc/macos/RectangleProConfig.json" \
+		"$HOME/Library/Application Support/Rectangle Pro/"
+	open -a "$appname"
 end
 
 # Adapted from https://stackoverflow.com/a/44811468
