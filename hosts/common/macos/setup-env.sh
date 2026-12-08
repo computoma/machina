@@ -22,6 +22,7 @@ run defaults write -g InitialKeyRepeat -int 10
 run defaults write -g KeyRepeat -int 1
 run defaults write -g NSConvolutionOverride1 -float 15
 run defaults write -g NSConvolutionOverride2 -float 15
+run defaults write -g NSSplitViewItemSidebarDefaultsToFloatingAppearance -bool false
 run defaults write -g NSWindowShouldDragOnGesture -bool true
 run killall Dock
 
