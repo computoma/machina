@@ -20,6 +20,8 @@ run defaults write com.apple.TimeMachine DoNotOfferNewDisksForBackup -bool true
 run defaults write -g ApplePressAndHoldEnabled -bool false
 run defaults write -g InitialKeyRepeat -int 10
 run defaults write -g KeyRepeat -int 1
+run defaults write -g NSConvolutionOverride1 -float 15
+run defaults write -g NSConvolutionOverride2 -float 15
 run defaults write -g NSWindowShouldDragOnGesture -bool true
 run killall Dock
 
