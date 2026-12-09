@@ -20,9 +20,12 @@ run defaults write com.apple.TimeMachine DoNotOfferNewDisksForBackup -bool true
 run defaults write -g ApplePressAndHoldEnabled -bool false
 run defaults write -g InitialKeyRepeat -int 10
 run defaults write -g KeyRepeat -int 1
-run defaults write -g NSConvolutionOverride1 -float 15
-run defaults write -g NSConvolutionOverride2 -float 15
-run defaults write -g NSSplitViewItemSidebarDefaultsToFloatingAppearance -bool false
+macos_major_version="$(sw_vers -productVersion | grep -o '^\d*')"
+if [ $((macos_major_version)) -eq 26 ]; then
+	run defaults write -g NSConvolutionOverride1 -float 15
+	run defaults write -g NSConvolutionOverride2 -float 15
+	run defaults write -g NSSplitViewItemSidebarDefaultsToFloatingAppearance -bool false
+fi
 run defaults write -g NSWindowShouldDragOnGesture -bool true
 run killall Dock
 
