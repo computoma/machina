@@ -69,7 +69,7 @@
 			"id": "screen_capture",
 			"versioned_id": "screen_capture",
 			"settings": {
-				"display_uuid": "8500F7D8-E834-405B-8149-4069885E0C35"
+				"display_uuid": "1CFA9615-A5DB-41DE-8238-98D127C1E1C8"
 			},
 			"mixers": 255,
 			"sync": 0,
@@ -192,7 +192,7 @@
 						"id": 1,
 						"group_item_backup": false,
 						"pos": {
-							"x": -134.5,
+							"x": 0.0,
 							"y": 0.0
 						},
 						"pos_rel": {
@@ -200,16 +200,16 @@
 							"y": -1.0
 						},
 						"scale": {
-							"x": 1.394444465637207,
-							"y": 1.394444465637207
+							"x": 1.0,
+							"y": 1.0
 						},
 						"scale_rel": {
 							"x": 1.394444465637207,
 							"y": 1.394444465637207
 						},
 						"bounds": {
-							"x": 2677.5,
-							"y": 1506.0
+							"x": 1920.0,
+							"y": 1080.0
 						},
 						"bounds_rel": {
 							"x": 3.555555582046509,
@@ -247,16 +247,16 @@
 						"id": 2,
 						"group_item_backup": false,
 						"pos": {
-							"x": 2542.5,
-							"y": 1236.0
+							"x": 1920.0,
+							"y": 886.5
 						},
 						"pos_rel": {
 							"x": 1.7777777910232544,
 							"y": 0.6414343118667603
 						},
 						"scale": {
-							"x": -1.0,
-							"y": 1.0
+							"x": -0.717131495475769,
+							"y": 0.717131495475769
 						},
 						"scale_rel": {
 							"x": -1.0,
@@ -355,7 +355,7 @@
 	"saved_projectors": [],
 	"preview_locked": false,
 	"scaling_enabled": false,
-	"scaling_level": -11,
+	"scaling_level": -8,
 	"scaling_off_x": 0.0,
 	"scaling_off_y": 0.0,
 	"virtual-camera": {
