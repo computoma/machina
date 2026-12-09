@@ -246,6 +246,7 @@ disable_system_services () {
 		com.apple.ftp-proxy
 		com.apple.ftpd
 		com.apple.GameController.gamecontrollerd
+		com.apple.gamepolicyd
 		com.apple.icloud.findmydeviced
 		com.apple.icloud.fmfd
 		com.apple.icloud.searchpartyd
@@ -256,6 +257,7 @@ disable_system_services () {
 		com.apple.ManagedClient.cloudconfigurationd
 		com.apple.mobile.obliteration
 		com.apple.mobile.softwareupdated
+		com.apple.mobileassetd
 		com.apple.modelcatalogd
 		com.apple.ModelCatalogAgent
 		com.apple.modelmanagerd
