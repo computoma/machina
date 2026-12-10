@@ -21,5 +21,12 @@
 			"space j": "workspace::ActivatePaneDown"
 
 		}
+	},
+	{
+		"context": "Editor && (vim_mode == normal || vim_mode == visual) && VimCount",
+		"bindings": {
+			"j": ["vim::Down", { "display_lines": false }],
+			"k": ["vim::Up", { "display_lines": false }]
+		}
 	}
 ]
