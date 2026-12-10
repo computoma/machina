@@ -9,6 +9,10 @@
 	{
 		"context": "Editor && (vim_mode == normal || vim_mode == visual)",
 		"bindings": {
+			"h": "vim::WrappingLeft",
+			"j": ["vim::Down", { "display_lines": true }],
+			"k": ["vim::Up", { "display_lines": true }],
+			"l": "vim::WrappingRight",
 			"shift-h": "pane::ActivatePreviousItem",
 			"shift-l": "pane::ActivateNextItem",
 			"space h": "workspace::ActivatePaneLeft",
