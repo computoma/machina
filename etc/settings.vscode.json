@@ -159,6 +159,18 @@
 			"commands": ["search.action.openNewEditorToSide"],
 			"silent": true
 		},
+		/*
+		{
+			"before": ["j"],
+			"after": ["g","j"],
+			"silent": true
+		},
+		{
+			"before": ["k"],
+			"after": ["g","k"],
+			"silent": true
+		},
+		*/
 		{
 			"before": ["u"],
 			"commands": ["undo"],
