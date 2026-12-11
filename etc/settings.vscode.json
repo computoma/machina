@@ -78,28 +78,6 @@
 	"vim.foldfix": true,
 	"vim.leader": "<space>",
 	"vim.whichwrap": "b,s,h,l",
-	"vim.visualModeKeyBindingsNonRecursive": [
-		{
-			"before": ["<"],
-			"after": ["<", "g", "v"],
-			"silent": true
-		},
-		{
-			"before": [">"],
-			"after": [">", "g", "v"],
-			"silent": true
-		},
-		{
-			"before": ["<S-j>"],
-			"commands": ["editor.action.moveLinesDownAction"],
-			"silent": true
-		},
-		{
-			"before": ["<S-k>"],
-			"commands": ["editor.action.moveLinesUpAction"],
-			"silent": true
-		}
-	],
 	"vim.normalModeKeyBindingsNonRecursive": [
 		{
 			"before": ["<S-h>"],
@@ -207,5 +185,27 @@
 			"commands": ["editor.action.toggleWordWrap"],
 			"silent": true
 		}
-	]
+	],
+	"vim.visualModeKeyBindingsNonRecursive": [
+		{
+			"before": ["<"],
+			"after": ["<", "g", "v"],
+			"silent": true
+		},
+		{
+			"before": [">"],
+			"after": [">", "g", "v"],
+			"silent": true
+		},
+		{
+			"before": ["<S-j>"],
+			"commands": ["editor.action.moveLinesDownAction"],
+			"silent": true
+		},
+		{
+			"before": ["<S-k>"],
+			"commands": ["editor.action.moveLinesUpAction"],
+			"silent": true
+		}
+	],
 }
