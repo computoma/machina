@@ -47,6 +47,9 @@ logi "Installing Pip packages ..."
 logi "Installing iSMC ..."
 /bin/bash "$ROOT_DIR"/etc/macos/scripts/install-ismc.sh
 
+logi "Adding the encrypted DNS profile ..."
+open "$ROOT_DIR/etc/macos/encrypted-dns.mobileconfig"
+
 logi "Taking care of the remaining environment settings ..."
 /bin/bash "$COMMON_DIR"/setup-env.sh
 /bin/bash "$COMMON_DIR"/setup-env-bootprefs.sh

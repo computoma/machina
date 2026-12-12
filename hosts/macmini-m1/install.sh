@@ -64,6 +64,9 @@ logi "Installing VSCode's extensions ..."
 # logi "Installing emulators ..."
 # /bin/bash "$SCRIPT_DIR"/install-emulators.sh
 
+logi "Adding the encrypted DNS profile ..."
+open "$ROOT_DIR/etc/macos/encrypted-dns.mobileconfig"
+
 logi "Taking care of the remaining environment settings ..."
 /bin/bash "$COMMON_DIR"/setup-env.sh
 

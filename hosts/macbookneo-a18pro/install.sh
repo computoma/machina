@@ -64,6 +64,9 @@ logi "Installing VSCode's extensions ..."
 /bin/bash "$ROOT_DIR"/etc/scripts/install-vscode-extensions.sh \
 	--extensions-list "$ROOT_DIR"/etc/vscode.extensions.ai.txt
 
+logi "Adding the encrypted DNS profile ..."
+open "$ROOT_DIR/etc/macos/encrypted-dns.mobileconfig"
+
 logi "Taking care of the remaining environment settings ..."
 /bin/bash "$COMMON_DIR"/setup-env.sh
 /bin/bash "$COMMON_DIR"/setup-env-bootprefs.sh
