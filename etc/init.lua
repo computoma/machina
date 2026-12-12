@@ -50,10 +50,8 @@ vim.opt.wrap = false                            -- Wrap text.
 
 if os.getenv("SKIP_LOADING_PLUGINS") == "yes" then
 	if os.getenv("COLORTERM") ~= "truecolor" then
-		vim.cmd.set("notermguicolors")
+		vim.opt.termguicolors = false
 	end
-	vim.cmd[[colorscheme default]]
-	vim.api.nvim_set_hl(0, "Normal", { ctermbg=nil, bg=nil, force=true })
 end
 
 
@@ -76,17 +74,15 @@ if os.getenv("ACT_AS_PAGER") == "yes" then
 end
 
 -- Toggle search matches highlighting when pressing <ESC> in normal mode.
-vim.keymap.set("n", "<ESC>",
-function ()
-	if vim.o.hlsearch then
-		vim.o.hlsearch = false
+vim.keymap.set("n", "<Esc>", function()
+	if vim.v.hlsearch == 1 then
+		vim.cmd.nohlsearch()
+		print("Search highlight disabled.")
 
 		local key = vim.api.nvim_replace_termcodes("<ESC>", true, false, true)
 		vim.api.nvim_feedkeys(key, "n", true)
-
-		print("Search highlight disabled.")
 	else
-		vim.o.hlsearch = true
+	    vim.v.hlsearch = 1
 	end
 end, defaultOpts)
 
@@ -132,12 +128,8 @@ end, defaultOpts)
 -- Vim-only mappings: Edition
 vim.api.nvim_set_keymap("v", "<", "<gv", defaultOpts) -- Preserve visual mode after indenting text.
 vim.api.nvim_set_keymap("v", ">", ">gv", defaultOpts)
-vim.api.nvim_set_keymap("x", "<", "<gv", defaultOpts)
-vim.api.nvim_set_keymap("x", ">", ">gv", defaultOpts)
 vim.api.nvim_set_keymap("v", "<S-j>", ":move .+2<CR>==gv=gv", defaultOpts) -- Move selected text down/up.
 vim.api.nvim_set_keymap("v", "<S-k>", ":move .-2<CR>==gv=gv", defaultOpts)
-vim.api.nvim_set_keymap("x", "<S-j>", ":move '>+1<CR>gv-gv=gv", defaultOpts)
-vim.api.nvim_set_keymap("x", "<S-k>", ":move '<-2<CR>gv-gv=gv", defaultOpts)
 vim.api.nvim_set_keymap("x", "P", "I<C-r>0<ESC>", defaultOpts) -- Paste before visual block.
 vim.api.nvim_set_keymap("n", "<S-k>", "k<S-j>", defaultOpts)   -- Append to line above.
 vim.api.nvim_set_keymap("n", "<S-u>", "<C-r>", defaultOpts)    -- Redo w/ <S-u> instead of <C-r>
@@ -168,22 +160,23 @@ for i = 1,9 do -- Go to n-th tab.
 end
 	-- Improve default search behavior by highlighting w/o moving to the next match.
 vim.keymap.set("n", "*", function ()
-	vim.opt.hlsearch = true
+	vim.v.hlsearch = true
 	vim.cmd([[keepjumps normal! msHmt`s*`tzt`s]])
 end, defaultOpts)
 vim.keymap.set("n", "#", function ()
-	vim.opt.hlsearch = true
+	vim.v.hlsearch = true
 	vim.cmd([[keepjumps normal! msHmt`s#`tzt`s]])
 end, defaultOpts)
 
 -- Re-enable search matches highlighting when searching for the next match.
 vim.keymap.set("n", "n", function ()
-	vim.opt.hlsearch = true
+	vim.v.hlsearch = true
 	local key = vim.api.nvim_replace_termcodes("n", true, false, true)
 	vim.api.nvim_feedkeys(key, "n", true)
 end, defaultOpts)
 vim.keymap.set("n", "N", function ()
 	vim.opt.hlsearch = true
+	vim.v.hlsearch = true
 	local key = vim.api.nvim_replace_termcodes("N", true, false, true)
 	vim.api.nvim_feedkeys(key, "n", true)
 end, defaultOpts)
@@ -199,7 +192,7 @@ vim.api.nvim_create_autocmd("FileType", {
 })
 
 
--- Plugins (TODO)
--- =======
+-- Colorscheme
+-- ===========
 vim.cmd.colorscheme("default")
-vim.api.nvim_set_hl(0, "Normal", { ctermbg=nil, bg=nil, force=true })
+vim.cmd("highlight Normal guibg=NONE ctermbg=NONE")
