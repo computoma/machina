@@ -19,20 +19,21 @@ run mkdir -p "$HOME"/Library/{KeyBindings,LaunchAgents}
 run mkdir -p "$HOME"/Library/Application\ Support/Code/User
 run mkdir -p "$HOME"/Library/Application\ Support/com.nuebling.mac-mouse-fix
 run mkdir -p "$HOME"/Library/Application\ Support/obs-studio/basic
-run mkdir -p "$XDG_CACHE_HOME"/code/{data/User,extensions}
 run mkdir -p "$XDG_CONFIG_HOME"/{bat/themes,fd,fish/completions}
 run mkdir -p "$XDG_CONFIG_HOME"/{ghostty,git,lf}
 run mkdir -p "$XDG_CONFIG_HOME"/{mise,nvim,pip,rg,zed}
 run mkdir -p "$CODE"
 
 if [[ -d $EXTERNAL_VOLUME ]]; then
-	run mkdir -p "$EXTERNAL_VOLUME"/.cache/codex
-	run mkdir -p "$EXTERNAL_VOLUME"/.cache/container
-	run mkdir -p "$EXTERNAL_VOLUME"/.cache/npm
+	run mkdir -p "$EXTERNAL_VOLUME"/.cache/{bun,code,codex,container,npm}
+	run mkdir -p "$EXTERNAL_VOLUME"/.cache/bun/{bin,install/{cache,global},transpiler}
+	run mkdir -p "$EXTERNAL_VOLUME"/.cache/code/{data/User,extensions}
 	run mkdir -p "$EXTERNAL_VOLUME"/Developer/{github,computoma}
 	run mkdir -p "$EXTERNAL_VOLUME"/Documents/{Captures,ChatGPT,Misc,Remote}
 	run mkdir -p "$EXTERNAL_VOLUME"/Downloads/{Brave,ChatGPT,Misc,Safari,Torrents}
 
+	run ln -fhs "$EXTERNAL_VOLUME"/.cache/bun "$XDG_CACHE_HOME"
+	run ln -fhs "$EXTERNAL_VOLUME"/.cache/code "$XDG_CACHE_HOME"
 	run ln -fhs "$EXTERNAL_VOLUME"/.cache/codex "$XDG_CACHE_HOME"
 	run ln -fhs "$XDG_CACHE_HOME"/codex "$HOME"/.codex
 	run ln -fhs "$EXTERNAL_VOLUME"/.cache/container "$XDG_CACHE_HOME"

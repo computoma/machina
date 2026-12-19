@@ -19,6 +19,7 @@ run mkdir -p "$HOME"/Library/{KeyBindings,LaunchAgents}
 run mkdir -p "$HOME"/Library/Application\ Support/Code/User
 run mkdir -p "$HOME"/Library/Application\ Support/com.nuebling.mac-mouse-fix
 run mkdir -p "$HOME"/Library/Application\ Support/obs-studio/basic
+run mkdir -p "$XDG_CACHE_HOME"/bun/{bin,install/{cache,global},transpiler}
 run mkdir -p "$XDG_CACHE_HOME"/code/{data/User,extensions}
 run mkdir -p "$XDG_CACHE_HOME"/{codex,container,npm}
 run mkdir -p "$XDG_CONFIG_HOME"/{bat/themes,fd,fish/completions}

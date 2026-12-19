@@ -14,7 +14,10 @@ export XDG_CONFIG_HOME="$HOME/.config"
 export XDG_DATA_HOME="$HOME/.local/share"
 export XDG_STATE_HOME="$HOME/.local/state"
 
-export BUN_RUNTIME_TRANSPILER_CACHE_PATH="$XDG_CACHE_HOME/bun/cache-transpiler"
+export BUN_INSTALL_BIN="$XDG_CACHE_HOME/bun/bin"
+export BUN_INSTALL_CACHE_DIR="$XDG_CACHE_HOME/bun/install/cache"
+export BUN_INSTALL_GLOBAL_DIR="$XDG_CACHE_HOME/bun/install/global"
+export BUN_RUNTIME_TRANSPILER_CACHE_PATH="$XDG_CACHE_HOME/bun/transpiler"
 export CODE="$HOME/Developer"
 export CODEX_HOME="#CODEX_HOME"
 export CODEX_SPARKLE_ENABLED="false"
@@ -101,25 +104,29 @@ elif [ "$_arch" = "arm64" ] && [ -n "$HOMEBREW_PREFIX" ]; then
 	export SHELL="$HOMEBREW_PREFIX/bin/bash"
 fi
 
-[ -n "$HOMEBREW_PREFIX" ] &&
-[ -d "$HOMEBREW_PREFIX/opt/libpq/bin:$PATH" ] &&
-[[ ! ":$PATH:" == *":$HOMEBREW_PREFIX/opt/libpq/bin:"* ]] &&
-	export PATH="$HOMEBREW_PREFIX/opt/libpq/bin:$PATH"
+if [ -n "$HOMEBREW_PREFIX" ]; then
+	[ -d "$HOMEBREW_PREFIX/opt/libpq/bin" ] &&
+	[[ ! ":$PATH:" == *":$HOMEBREW_PREFIX/opt/libpq/bin:"* ]] &&
+		export PATH="$HOMEBREW_PREFIX/opt/libpq/bin:$PATH"
 
-[ -n "$HOMEBREW_PREFIX" ] &&
-[[ ! ":$PATH:" == *":$HOMEBREW_PREFIX/sbin:"* ]] &&
-	export PATH="$HOMEBREW_PREFIX/sbin:$PATH"
+	[ -d "$HOMEBREW_PREFIX/sbin" ] &&
+	[[ ! ":$PATH:" == *":$HOMEBREW_PREFIX/sbin:"* ]] &&
+		export PATH="$HOMEBREW_PREFIX/sbin:$PATH"
 
-[ -n "$HOMEBREW_PREFIX" ] &&
-[[ ! ":$PATH:" == *":$HOMEBREW_PREFIX/bin:"* ]] &&
-	export PATH="$HOMEBREW_PREFIX/bin:$PATH"
+	[ -d "$HOMEBREW_PREFIX/bin" ] &&
+	[[ ! ":$PATH:" == *":$HOMEBREW_PREFIX/bin:"* ]] &&
+		export PATH="$HOMEBREW_PREFIX/bin:$PATH"
+fi
 
+[ -d "$HOME/.docker/bin" ] &&
 [[ ! ":$PATH:" == *":$HOME/.docker/bin:"* ]] &&
 	export PATH="$PATH:$HOME/.docker/bin"
 
+[ -d "$HOME/.local/bin" ] &&
 [[ ! ":$PATH:" == *":$HOME/.local/bin:"* ]] &&
 	export PATH="$PATH:$HOME/.local/bin"
 
+[ -d "$XDG_CACHE_HOME/bun/bin" ] &&
 [[ ! ":$PATH:" == *":$XDG_CACHE_HOME/bun/bin:"* ]] &&
 	export PATH="$PATH:$XDG_CACHE_HOME/bun/bin"
 

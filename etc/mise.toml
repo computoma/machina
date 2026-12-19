@@ -5,4 +5,4 @@ experimental = true
 use_versions_host = false
 
 [tools]
-node = ["24"]
+bun = ["1"]
